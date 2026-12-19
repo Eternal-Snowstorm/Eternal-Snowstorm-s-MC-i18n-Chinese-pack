@@ -79,6 +79,7 @@
 	"item.functionalstorage.pusher_upgrade": "输出升级",
 	"item.functionalstorage.redstone_upgrade": "红石升级",
 	"item.functionalstorage.void_upgrade": "虚空升级",
+	"item.functionalstorage.max_storage_upgrade": "终极存储升级",
 	"item.utility.direction": "方向:",
 	"item.utility.direction.desc": "在GUI中右键单击以更改方向",
 	"item.utility.downgrade": "将槽位降级至最多存储64个物品",
